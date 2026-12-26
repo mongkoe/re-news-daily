@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>부동산 뉴스 브리핑 2026-12-27</title>
+<style>
+:root { color-scheme: light; }
+html { scroll-behavior: smooth; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 0;
+  background: #f5f6f8;
+  color: #1a1a1a;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  line-height: 1.5;
+}
+.wrap { max-width: 940px; margin: 0 auto; padding: 16px; }
+header.top { padding: 8px 0 16px; border-bottom: 1px solid #e0e0e0; margin-bottom: 20px; }
+header.top h1 { font-size: 30px; margin: 0 0 6px; }
+header.top .sub { color: #666; font-size: 19px; margin-bottom: 10px; }
+header.top .nav { display: flex; gap: 12px; font-size: 19px; }
+header.top .nav a { color: #1a56db; text-decoration: none; }
+header.top .nav a:hover { text-decoration: underline; }
+
+section { margin-bottom: 28px; scroll-margin-top: 16px; }
+section h2 { font-size: 23px; margin: 0 0 12px; }
+
+.cards { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 560px) {
+  .cards { grid-template-columns: 1fr 1fr; }
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid #e5e5e5;
+}
+.card .thumb { width: 100%; height: 140px; object-fit: cover; background: #eee; }
+.card .thumb-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef1ff;
+  color: #3348c7;
+  font-size: 19px;
+  font-weight: 600;
+  text-align: center;
+  padding: 0 12px;
+}
+.card-body { padding: 10px 12px 12px; }
+.card-title {
+  font-size: 21px;
+  margin: 0 0 6px;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.card .meta { font-size: 16px; color: #888; margin-bottom: 6px; }
+.card .summary {
+  font-size: 18px;
+  color: #555;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.summary-box {
+  background: #eef4ff;
+  border: 1px solid #c9dcff;
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+.summary-box h2 { margin: 0 0 10px; }
+.summary-box .lede { font-size: 19px; color: #1a1a1a; margin: 0 0 12px; line-height: 1.6; }
+.overview { margin: 0 0 14px; padding: 12px 14px; background: #fff; border-radius: 8px; border: 1px solid #d9e4fb; }
+.overview p { font-size: 18px; color: #333; margin: 0 0 8px; line-height: 1.6; }
+.overview p:last-child { margin-bottom: 0; }
+.highlight-list { list-style: none; margin: 0; padding: 0; }
+.highlight-item {
+  font-size: 19px;
+  padding: 8px 0;
+  border-top: 1px solid #d9e4fb;
+  line-height: 1.5;
+}
+.highlight-item:first-child { border-top: none; }
+.highlight-item a { color: #1a1a1a; text-decoration: none; font-weight: 600; }
+.highlight-item a:hover { text-decoration: underline; }
+.topic-chip {
+  display: inline-block;
+  background: #3348c7;
+  color: #fff;
+  font-size: 15px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-right: 4px;
+  white-space: nowrap;
+}
+
+.topic-section h2 { }
+.topic-more { margin-top: 8px; font-size: 18px; }
+.topic-more summary { cursor: pointer; color: #1a56db; padding: 6px 0; }
+.topic-more ul.list { margin-top: 8px; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  background: #eef1ff;
+  color: #3348c7;
+  font-size: 18px;
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+.topic-nav-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.topic-nav-chip {
+  display: inline-block;
+  background: #fff;
+  color: #3348c7;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border: 1px solid #3348c7;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.topic-nav-chip:hover { background: #eef1ff; }
+
+.badge {
+  display: inline-block;
+  background: #fff1e6;
+  color: #c25a00;
+  font-size: 15px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-left: 6px;
+  white-space: nowrap;
+}
+
+ul.list { list-style: none; margin: 0; padding: 0; }
+.item {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+}
+.item-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px; }
+.item-title { font-size: 21px; color: #1a1a1a; text-decoration: none; font-weight: 600; }
+.item-title:hover { text-decoration: underline; }
+.item .meta { font-size: 16px; color: #888; margin: 4px 0 6px; }
+.item .summary { font-size: 18px; color: #555; margin: 0 0 6px; }
+.related { font-size: 18px; }
+.related summary { cursor: pointer; color: #1a56db; }
+.related ul { margin: 6px 0 0; padding-left: 18px; }
+.related li { margin-bottom: 4px; }
+.related a { color: #1a1a1a; text-decoration: none; }
+.related a:hover { text-decoration: underline; }
+.related .press { color: #888; }
+
+footer {
+  border-top: 1px solid #e0e0e0;
+  padding-top: 16px;
+  font-size: 16px;
+  color: #888;
+}
+footer .sources { margin-bottom: 8px; }
+footer .src.fail { color: #c0392b; }
+footer .copyright { margin-bottom: 8px; }
+footer a { color: #1a56db; text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>부동산 뉴스 브리핑</h1>
+    <div class="sub">2026년 12월 27일 (일) · 기사 37건 · 오전 6:30 수집</div>
+    <nav class="nav">
+      <a href="2026-12-26.html">어제 브리핑</a>
+      <a href="index.html">지난 브리핑</a>
+    </nav>
+  </header>
+
+  <section class="summary-box">
+  <h2>오늘의 요약</h2>
+  <p class="lede">총 37건이 수집되었습니다. 대출·금융 12건, 분양·청약 6건, 시장·시세 6건 순으로 많았습니다.</p>
+  <div class="overview">
+    <p>대출·금융(12건) — &#x27;부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져&#x27; 등의 보도가 이어졌습니다. 이어 &quot;내년까지 추가 금리 인상을 가정하고 주거 취약계층의 내 집 마련을 위한 대출에는 정책 금리 적용 등 이자 부담을 경감시켜야 한다&quot;고 덧붙…</p>
+    <p>분양·청약(6건) — &#x27;10대 건설사 올해 아파트 공급, 목표치 ⅔ 그쳐…내년도 &#x27;흐림&#x27;&#x27; 등의 보도가 이어졌습니다. 신월곡1(2천200가구), 안산 중앙5-1(897가구), 신림2(715가구) 사업장 등이 청약을 받을 예정이다.</p>
+    <p>시장·시세(6건) — &#x27;불 꺼진 상가를 노인돌봄센터로...공실·돌봄 함께 잡는다&#x27; 등의 보도가 이어졌습니다. 국내 부동산 시장의 침체와 맞물려 높은 수준을 유지하고 있습니다.</p>
+    <p>재건축·재개발(5건) — &#x27;&quot;재건축하면 돈 번다더니&quot;…분담금·재초환에 달라진 셈법[재건축의 역&#x27; 등의 보도가 이어졌습니다. 국토교통부 실거래가 공개시스템에 따르면 서울 강남구 대치동 은마아파트 전용 76㎡는 지난달 23일...</p>
+  </div>
+  <ul class="highlight-list">
+    <li class="highlight-item"><span class="topic-chip">대출·금융</span> <a href="https://n.news.naver.com/mnews/article/001/0016521207?sid=101" target="_blank" rel="noopener">부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져</a><span class="badge">2개 언론사</span></li>
+    <li class="highlight-item"><span class="topic-chip">분양·청약</span> <a href="https://n.news.naver.com/mnews/article/001/0016521215?sid=101" target="_blank" rel="noopener">10대 건설사 올해 아파트 공급, 목표치 ⅔ 그쳐…내년도 &#x27;흐림&#x27;</a><span class="badge">2개 언론사</span></li>
+    <li class="highlight-item"><span class="topic-chip">시장·시세</span> <a href="https://n.news.naver.com/mnews/article/052/0002452301?sid=102" target="_blank" rel="noopener">불 꺼진 상가를 노인돌봄센터로...공실·돌봄 함께 잡는다</a></li>
+    <li class="highlight-item"><span class="topic-chip">재건축·재개발</span> <a href="https://n.news.naver.com/mnews/article/003/0014407744?sid=101" target="_blank" rel="noopener">&quot;재건축하면 돈 번다더니&quot;…분담금·재초환에 달라진 셈법[재건축의 역...</a><span class="badge">2개 언론사</span></li>
+    <li class="highlight-item"><span class="topic-chip">정책·제도</span> <a href="https://n.news.naver.com/mnews/article/421/0009365875?sid=101" target="_blank" rel="noopener">대출 규제에 서울 아파트 &#x27;15억 이하&#x27; 쏠림…거래 비중 80% 육박</a><span class="badge">2개 언론사</span></li>
+    <li class="highlight-item"><span class="topic-chip">기타</span> <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zY3FOVFNTbkxtWEdXWUtNZWNsRm5XUElDVm5aZWtSNjRRVEVhYTBPSzNRd000VXF1WkY5MnhtSmJkX0NDU1NiOWlaRQ?oc=5" target="_blank" rel="noopener">부동산 상위 1% 기준선 34억원…중위값과 20배 격차</a></li>
+  </ul>
+</section>
+
+  <section>
+    <h2>주요뉴스</h2>
+    <div class="cards">
+      <a class="card" href="https://n.news.naver.com/mnews/article/421/0009365875?sid=101" target="_blank" rel="noopener">
+  <img class="thumb" src="https://imgnews.pstatic.net/image/421/2026/12/27/0009365875_001_20261227060506915.jpg?type=w800" alt="" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"><div class="thumb thumb-fallback" style="display:none"><span>정책·제도</span></div>
+  <div class="card-body">
+    <span class="badge">2개 언론사 보도</span>
+    <h3 class="card-title">대출 규제에 서울 아파트 &#x27;15억 이하&#x27; 쏠림…거래 비중 80% 육박</h3>
+    <div class="meta">news1.kr · 06:05</div>
+    <p class="summary">정부가 지난해 10·15 대책으로 수도권·규제지역 내 주택 구입 목적의 주택담보대출 한도를 시가 15억 원 이하는 6억 원, 15억 원 초과~25억 원 이하는 4억 원, 25억 원 초과는 2억 원으로 차등 적용했기 때문이다. 예를...</p>
+  </div>
+</a>
+<a class="card" href="https://n.news.naver.com/mnews/article/001/0016521215?sid=101" target="_blank" rel="noopener">
+  <img class="thumb" src="https://imgnews.pstatic.net/image/001/2026/12/27/PYH2026112203590001300_P4_20261227055620651.jpg?type=w800" alt="" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"><div class="thumb thumb-fallback" style="display:none"><span>분양·청약</span></div>
+  <div class="card-body">
+    <span class="badge">2개 언론사 보도</span>
+    <h3 class="card-title">10대 건설사 올해 아파트 공급, 목표치 ⅔ 그쳐…내년도 &#x27;흐림&#x27;</h3>
+    <div class="meta">yna.co.kr · 05:55</div>
+    <p class="summary">신월곡1(2천200가구), 안산 중앙5-1(897가구), 신림2(715가구) 사업장 등이 청약을 받을 예정이다. 대형 건설사들이 내년 공급 계획 물량을 대폭 늘리긴 했지만 올해 분양 실적을 제한한 요인들이 지속되는 한 내년...</p>
+  </div>
+</a>
+<a class="card" href="https://n.news.naver.com/mnews/article/001/0016521207?sid=101" target="_blank" rel="noopener">
+  <img class="thumb" src="https://imgnews.pstatic.net/image/001/2026/12/27/PYH2026031714170001300_P4_20261227055108874.jpg?type=w800" alt="" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"><div class="thumb thumb-fallback" style="display:none"><span>대출·금융</span></div>
+  <div class="card-body">
+    <span class="badge">2개 언론사 보도</span>
+    <h3 class="card-title">부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져</h3>
+    <div class="meta">yna.co.kr · 05:51</div>
+    <p class="summary">이어 &quot;내년까지 추가 금리 인상을 가정하고 주거 취약계층의 내 집 마련을 위한 대출에는 정책 금리 적용 등 이자 부담을 경감시켜야 한다&quot;고 덧붙였다. [표] 부동산 자산 중윗값, 상위 1·5% 기준선(단위 : 만원) ※ 자료...</p>
+  </div>
+</a>
+<a class="card" href="https://n.news.naver.com/mnews/article/003/0014407744?sid=101" target="_blank" rel="noopener">
+  <img class="thumb" src="https://imgnews.pstatic.net/image/003/2026/12/27/NISI20261206_0021557726_web_20261206121656_20261227050022299.jpg?type=w800" alt="" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"><div class="thumb thumb-fallback" style="display:none"><span>재건축·재개발</span></div>
+  <div class="card-body">
+    <span class="badge">2개 언론사 보도</span>
+    <h3 class="card-title">&quot;재건축하면 돈 번다더니&quot;…분담금·재초환에 달라진 셈법[재건축의 역...</h3>
+    <div class="meta">newsis.com · 05:00</div>
+    <p class="summary">국토교통부 실거래가 공개시스템에 따르면 서울 강남구 대치동 은마아파트 전용 76㎡는 지난달 23일... 신보연 세종대 부동산AI융합학과 교수는 &quot;임대주택도 분양가격에 준하는 수준으로 인수하면 지금보다 사업성이...</p>
+  </div>
+</a>
+    </div>
+  </section>
+
+  <section class="topic-nav">
+  <h2>주제별 뉴스 바로가기</h2>
+  <div class="topic-nav-list">
+    <a class="topic-nav-chip" href="#topic-loan">대출·금융 12</a>
+    <a class="topic-nav-chip" href="#topic-bunyang">분양·청약 6</a>
+    <a class="topic-nav-chip" href="#topic-market">시장·시세 6</a>
+    <a class="topic-nav-chip" href="#topic-redev">재건축·재개발 5</a>
+    <a class="topic-nav-chip" href="#topic-policy">정책·제도 4</a>
+    <a class="topic-nav-chip" href="#topic-etc">기타 4</a>
+  </div>
+</section>
+
+  <section>
+  <h2>오늘의 키워드</h2>
+  <div class="chips"><span class="chip">대출</span><span class="chip">아파트</span><span class="chip">공급</span><span class="chip">2027년</span><span class="chip">서울</span><span class="chip">상위</span><span class="chip">1년</span><span class="chip">문턱</span></div>
+</section>
+
+  <section class="topic-section" id="topic-loan">
+  <h2>대출·금융 (12건)</h2>
+  <ul class="list">
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/001/0016521207?sid=101" target="_blank" rel="noopener">부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져</a>
+    <span class="badge">2개 언론사 보도</span>
+  </div>
+  <div class="meta">yna.co.kr · 05:51</div>
+  <p class="summary">이어 &quot;내년까지 추가 금리 인상을 가정하고 주거 취약계층의 내 집 마련을 위한 대출에는 정책 금리 적용 등 이자 부담을 경감시켜야 한다&quot;고 덧붙였다. [표] 부동산 자산 중윗값, 상위 1·5% 기준선(단위 : 만원) ※ 자료...</p>
+  <details class="related"><summary>관련 기사 더보기</summary><ul><li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUcEl2Mng5WjZlRkpZY0NxaDBXNGVNNnc0cy05UGE0YWlRS1FnaS1hMjNsbTdFSlhmMlIwMnpvSF8zcGlXVGF3MVByLTQ1TzNudHc?oc=5" target="_blank" rel="noopener">부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져</a> <span class="press">· 매일경제 마켓</span></li></ul></details>
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://www.starnewskorea.com/star/2026/12/27/2026122700474667952" target="_blank" rel="noopener">구준엽, 故서희원과 추억 깃든 신혼집 결국 매각..8억 손해 [스타이슈]</a>
+    <span class="badge">2개 언론사 보도</span>
+  </div>
+  <div class="meta">starnewskorea.com · 00:51</div>
+  <p class="summary">특히 현지 부동산 업계에서는 매달 수천만원에 달하는 주택담보대출 상환 부담이 매각에 영향을 미쳤을 가능성을 제기했다. 앞서 대만 언론은 해당 아파트의 월 대출 상환액이 한화 약 4400만원에 달한다고 보도한 바...</p>
+  <details class="related"><summary>관련 기사 더보기</summary><ul><li><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBpcGdkRmFyT2VkTDJXVldHR0xJeHYxNlkyc2hpMlE2Mmd4SHRvSDVzbGVTczRtQTZYNnpzRzBwVTFLbVVXaUhPcExxV1ZpTUIyeDQtR0Zkb01LbXhlZmRWbjhZLWo1MGV5WE5td2VjTHMwYWc?oc=5" target="_blank" rel="noopener">구준엽, 故서희원과 추억 깃든 신혼집 결국 매각..8억 손해 [스타이슈]</a> <span class="press">· 스타뉴스</span></li></ul></details>
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://www.theguru.co.kr/news/article.html?no=111457" target="_blank" rel="noopener">순익 20조 시대 연 4대 금융지주…내년엔 성장세 &#x27;제동&#x27; 걸리나</a>
+    <span class="badge">2개 언론사 보도</span>
+  </div>
+  <div class="meta">theguru.co.kr · 00:02</div>
+  <p class="summary">정부의 가계대출 규제와 생산적 금융 확대 기조에 맞춰 은행들이 기업대출 비중을 늘린 결과다. 지난 7~11월 4대 은행의 기업대출 증가액은 29조3152억원으로 가계대출 증가액(10조8028억원)의 약 2.7배에 달했다. 다만...</p>
+  <details class="related"><summary>관련 기사 더보기</summary><ul><li><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE82WmxXbmxlcnRoMl8tMmFwcEY2dUFCVHB4ZnFRaHE2aFU1NUhtLVFLbWlBYXdXaEJjcTAtZEUxc1B4Q2VZSF9FUkNaSWJYRHdkdTE1M284UWtuZXozV0RRWDdWaw?oc=5" target="_blank" rel="noopener">순익 20조 시대 연 4대 금융지주…내년엔 성장세 &#x27;제동&#x27; 걸리나</a> <span class="press">· 더구루</span></li></ul></details>
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/003/0014407697?sid=101" target="_blank" rel="noopener">구준엽·故서희원 타이베이 신혼집, 매입가보다 약 8억원 낮게 매각</a>
+    <span class="badge">2개 언론사 보도</span>
+  </div>
+  <div class="meta">newsis.com · 00:00</div>
+  <p class="summary">현지 업계와 신촨(馨傳) 부동산 싱크탱크 허스창(何世昌) 집행장은 입지와 관리 품질이 우수한 단지임에도 손실 매각이 이뤄진 배경으로 월 100만~119만 대만달러(약 4400만~4800만원) 수준으로 전해진 주택담보대출...</p>
+  <details class="related"><summary>관련 기사 더보기</summary><ul><li><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE41eFhJQVdRZmM4cG5rd0hSek9MYzRqWVJVaGV2ODE2VUZzWWwxemtFR1pVR0ktcnhVTmVpNkpwZThIZmFXN1pDV0FIajU1a09SNk4tTmhxVk1FcFM2QlBWeA?oc=5" target="_blank" rel="noopener">구준엽·故서희원 타이베이 신혼집, 매입가보다 약 8억원 낮게 매각</a> <span class="press">· 뉴시스</span></li></ul></details>
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/421/0009365880?sid=101" target="_blank" rel="noopener">&#x27;총량 리셋&#x27; 앞둔 은행들, 대출 문턱 낮춘다…남은 여력 2.2조</a>
+    
+  </div>
+  <div class="meta">news1.kr · 06:20</div>
+  <p class="summary">여기에 △고액·고DSR(총부채원리금상환비율) 주담대 △고가주택·고LTV 주담대 △다주택(3주택 이상) 등을... 5배 △주택 15억 원 초과·LTV 40% 초과 시 RW 3배 △대출액 4억 원 초과·DSR 35% 초과 시 RW 3배 △주택 25억 원...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/001/0016521204?sid=101" target="_blank" rel="noopener">[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담</a>
+    
+  </div>
+  <div class="meta">yna.co.kr · 05:47</div>
+  <p class="summary">안성배 대외경제정책연구원(KIEP) 원장 직무대행은 &quot;부동산, 주식시장 등 자산 가격이 급등한 뒤 조정기에 접어드는 상황이 금리 인상 시기와 맞물리면 대환·차환 등 신용시장이 경색돼 실물경기에 영향을 미칠 수 있다&quot;고...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vM2NEdkk3MlVSOFliMDlxLWxCWGpEYVMtU0VFbnFvYWE3WWFNRENla3ZCaGljVmRFXzdIZlp0bXBZclpMaE1JQnFR?oc=5" target="_blank" rel="noopener">새해 대출 한도 리셋, 실수요자에게는 반쯤 좋은 뉴스</a>
+    
+  </div>
+  <div class="meta">브런치 · 00:57</div>
+  
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://www.econovill.com/news/articleView.html?idxno=762300" target="_blank" rel="noopener">AI 성장의 빛과 부채의 그림자…2027년 증시를 가를 변수 [편집인 칼럼]</a>
+    
+  </div>
+  <div class="meta">econovill.com · 00:48</div>
+  <p class="summary">◆ 금리와 부채가 다시 묻는 성장의 대가 미국의 통화정책도 이 같은 부담을 키우는 변수다. 물가가 목표... 2008년 글로벌 금융위기 전에는 부동산 가격 상승에 대한 믿음이 과도한 차입을 키웠다. 두 시기의 원인과 시장...</p>
+  
+</li>
+  </ul>
+  <details class="topic-more">
+    <summary>더보기 (4건)</summary>
+    <ul class="list">
+      <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/021/0002842662?sid=102" target="_blank" rel="noopener">“좋은 차·집 없이 베풀어” 장나라가 2000만원 기부한 곳</a>
+    
+  </div>
+  <div class="meta">munhwa.com · 00:22</div>
+  <p class="summary">최근에는 2002년 마련한 일산 아파트 매입 당시 받았던 주택담보대출 3억8000만 원을 지난해 전액 상환한 사실이 알려져 화제를 모았다. 그는 결혼 후에도 이 아파트에 신혼살림을 차렸다.</p>
+  
+</li>
+      <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MVUVVUm15X0hDWlU4NHhkUjFtdWxoR0ZwR0lvSEdBX0w1RkVpTkJ4QUpmemVqRkJqbmtGZ29nV2RELS1sSmRNWlhtbHp0dkRDUVVzWjJ6Z2taLVRLMU54NTFWbm84UDdT?oc=5" target="_blank" rel="noopener">‘대출 오픈런’ 해소될까…금융위, 가계대출 총량 3%로 올린다</a>
+    
+  </div>
+  <div class="meta">JTBC · 00:12</div>
+  
+  
+</li>
+      <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://www.theguru.co.kr/news/article.html?no=111551" target="_blank" rel="noopener">[K-방산 AtoZ] 독일 장갑차보다 비쌌는데…호주軍 평가표로 본 한화 &#x27;레...</a>
+    
+  </div>
+  <div class="meta">theguru.co.kr · 00:02</div>
+  <p class="summary">2023년 4월 호주 정부가 국방전략검토(DSR) 결과를 수용하면서 발주 물량은 1개 대대분인 129대로 쪼그라들었다. 한화에어로스페이스와 라인메탈이 다시 제출한 견적의 차이는 13억4400만 호주달러에 달했다. 호주...</p>
+  
+</li>
+      <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://www.newsis.com/view/NISX20261224_0003923224" target="_blank" rel="noopener">&quot;연예인 빌딩도 손절 못 피했다&quot;…MC몽·신혜성 등 투자 실패 사례</a>
+    
+  </div>
+  <div class="meta">newsis.com · 00:00</div>
+  <p class="summary">계약금 19억 원을 포기할 수 없었던 옥주현은 대부업체에서 고금리 자금을 빌려 잔금을 치르고 등기를 마쳤다. 하지만 이후에도 신사동 건물이 팔리지 않으면서 기존 건물 대출 이자(월 약 5000만원)와 대부업체 고금리...</p>
+  
+</li>
+    </ul>
+  </details>
+</section>
+<section class="topic-section" id="topic-bunyang">
+  <h2>분양·청약 (6건)</h2>
+  <ul class="list">
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/001/0016521215?sid=101" target="_blank" rel="noopener">10대 건설사 올해 아파트 공급, 목표치 ⅔ 그쳐…내년도 &#x27;흐림&#x27;</a>
+    <span class="badge">2개 언론사 보도</span>
+  </div>
+  <div class="meta">yna.co.kr · 05:55</div>
+  <p class="summary">신월곡1(2천200가구), 안산 중앙5-1(897가구), 신림2(715가구) 사업장 등이 청약을 받을 예정이다. 대형 건설사들이 내년 공급 계획 물량을 대폭 늘리긴 했지만 올해 분양 실적을 제한한 요인들이 지속되는 한 내년...</p>
+  <details class="related"><summary>관련 기사 더보기</summary><ul><li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vbXNyVE5rbnZvUWxuNnp1WTFESEFzUHNwanV3aXlBWXBYUFVCRVkxOE1HbnJYM2FIQ2FNYTRYd1FBUnpPWXNUWlZ2TlhMeU1mR3c?oc=5" target="_blank" rel="noopener">10대 건설사 올해 아파트 공급, 목표치 ⅔ 그쳐…내년도 &#x27;흐림&#x27;</a> <span class="press">· 매일경제 마켓</span></li></ul></details>
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://www.financialpost.co.kr/news/articleView.html?idxno=308727" target="_blank" rel="noopener">재건축 수주 역대 최대…커지는 지역별 공급 격차</a>
+    
+  </div>
+  <div class="meta">financialpost.co.kr · 06:00</div>
+  <p class="summary">청약 시장마저 얼어붙어 분양평가 전문업체 리얼하우스가 청약홈 자료를 분석한 결과 11월 모집공고를 낸 전국 29개 단지 중 17곳(58.6%)이 1순위에서 미달하며 석 달 연속 과반 미달을 기록했다. 일반분양이 팔리지...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/001/0016521213?sid=101" target="_blank" rel="noopener">내년 전국 민간아파트 분양 18만6천호…올해보다 3.5% 감소</a>
+    
+  </div>
+  <div class="meta">yna.co.kr · 05:55</div>
+  <p class="summary">8%가 정비사업 공급 물량 과거 대비 적은 수준…금리 등 영향 큰 정비사업 비중 커 (서울=연합뉴스) 임기창 오예진 오진송 기자 = 내년 전국에서 예정된 민간 아파트 분양 물량이 올해 분양 실적 대비 소폭 감소할...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/001/0016521203?sid=101" target="_blank" rel="noopener">[2027 경제전망] ② 반도체 호황 내년까지 간다…2028년은 갈림길</a>
+    
+  </div>
+  <div class="meta">yna.co.kr · 05:47</div>
+  <p class="summary">미분양과 부동산 프로젝트파이낸싱(PF) 구조조정으로 주거용 건축의 회복은 늦어질 것으로 봤다. 기관장 6명 중 5명 &quot;AI 투자 위축 최대 위험&quot;…미국 통상정책도 변수 6명 중 권남훈 원장을 제외한 5명은 내년 한국...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://www.worktoday.co.kr/news/articleView.html?idxno=94453" target="_blank" rel="noopener">연말 분양시장, 전국 10곳서 3432가구 청약 … 수도권·지방 공급 이어져</a>
+    
+  </div>
+  <div class="meta">worktoday.co.kr · 01:16</div>
+  <p class="summary">연말 분양시장에서 전국 10개 단지가 청약 일정에 돌입한다. 수도권에서는 인천 검단과 영종, 경기 수원... 단지는 지하 6층~지상 49층, 3개 동 규모의 주상복합으로 아파트 612가구와 오피스텔 86실로 구성된다 아파트는...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/468/0001290033?sid=101" target="_blank" rel="noopener">현대건설 ‘디에이치 반포124’…베일 벗었다</a>
+    
+  </div>
+  <div class="meta">sportsseoul.com · 00:08</div>
+  <p class="summary">청약은 내년 1월 4일 특별공급을 시작으로 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 순으로 진행한다. 당첨자 발표는 1월 13일이다. 정당계약은 설 연휴 나흘을 제외하고 1월 30일부터 2월 13일까지...</p>
+  
+</li>
+  </ul>
+  
+</section>
+<section class="topic-section" id="topic-market">
+  <h2>시장·시세 (6건)</h2>
+  <ul class="list">
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/052/0002452301?sid=102" target="_blank" rel="noopener">불 꺼진 상가를 노인돌봄센터로...공실·돌봄 함께 잡는다</a>
+    
+  </div>
+  <div class="meta">ytn.co.kr · 06:23</div>
+  <p class="summary">국내 부동산 시장의 침체와 맞물려 높은 수준을 유지하고 있습니다. 한국부동산원이 내놓은 올해 3분기 상업용부동산 임대동향조사 결과를 보면 전국일반상가 공실률은 13.7%로 다섯 분기 연속 상승하는 추세입니다. 이처럼...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKeE9EWGI4cEl6dE1haUI3dVZtZTZ3X0Y1dGtLSGJ1YzV1blBXcEpIR1BjQ0pMMFoyQUlZNlZiZEdEVmJrTTlkNG1YSXh5b3gxYkpyMmh5bXZEM3BPNFhDa2NNZVh6dnhk?oc=5" target="_blank" rel="noopener">[인터뷰] 서영수 SK증권 센터장 &quot;공공기관 이전, 서울 집값 잡을 기회&quot;</a>
+    
+  </div>
+  <div class="meta">www.ebn.co.kr · 06:00</div>
+  
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://www.ekn.kr/web/view.php?key=20261224025357956" target="_blank" rel="noopener">총선 1년 앞…“세금 풀고 靑인사 쇄신하면 승부 안갯속”</a>
+    
+  </div>
+  <div class="meta">ekn.kr · 06:00</div>
+  <p class="summary">민생경제 회복과 부동산 시장 안정, 첨단산업 육성 등 주요 정책에서 국민이 체감할 만한 성과를 내는 것이 중요하다. 특히 최근 국정 지지율이 연이어 최저치를 기록하는 등 하락세가 이어지는 상황에서 민심을 되돌릴...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://www.g-enews.com/view.php?ud=2026122617083934290c8c1c064d_1" target="_blank" rel="noopener">‘경제 겨울’ 비관론에 정면 반박 나선 中… 2027년 내수·재정 승부수</a>
+    
+  </div>
+  <div class="meta">g-enews.com · 05:56</div>
+  <p class="summary">소비 부진과 장기화한 부동산 침체, 서방의 무역 장벽 상승 등 대내외 악재가 겹친 상황에서 올해 연간... 내년 정책 무게추를 ‘내수 진작’과 ‘적극적 재정 확대’로 옮기는 구체적인 청사진을 내놨다. 이달 초...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/421/0009365850?sid=100" target="_blank" rel="noopener">지지율 하락에도 이 대통령 개혁 속도전…&#x27;부동산·지방이전·양극화&#x27; 시...</a>
+    
+  </div>
+  <div class="meta">news1.kr · 05:30</div>
+  <p class="summary">&quot;가시밭길 피하지 않을 것&quot;…최우선 과제 부동산 정책 27일 정치권에 따르면 이 대통령은 새해를 일주일 앞두고(24일) 주재한 수석보좌관회의에서 &quot;새해에는 임기를 새로 시작한다는 마음가짐으로 더 나은 미래를 향한...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/022/0004186042?sid=101" target="_blank" rel="noopener">주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈...</a>
+    
+  </div>
+  <div class="meta">segye.com · 03:08</div>
+  <p class="summary">SBS 제공 2026년 연말 부동산 시장의 공기도 만만치 않다. 한국부동산원 주간 아파트 가격 동향에서 서울 매매가격은 3주 연속, 강남구는 19주 연속 하락했다. 지지옥션 11월 경매동향에서도 전국 아파트 진행 건수는...</p>
+  
+</li>
+  </ul>
+  
+</section>
+<section class="topic-section" id="topic-redev">
+  <h2>재건축·재개발 (5건)</h2>
+  <ul class="list">
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/003/0014407744?sid=101" target="_blank" rel="noopener">&quot;재건축하면 돈 번다더니&quot;…분담금·재초환에 달라진 셈법[재건축의 역...</a>
+    <span class="badge">2개 언론사 보도</span>
+  </div>
+  <div class="meta">newsis.com · 05:00</div>
+  <p class="summary">국토교통부 실거래가 공개시스템에 따르면 서울 강남구 대치동 은마아파트 전용 76㎡는 지난달 23일... 신보연 세종대 부동산AI융합학과 교수는 &quot;임대주택도 분양가격에 준하는 수준으로 인수하면 지금보다 사업성이...</p>
+  <details class="related"><summary>관련 기사 더보기</summary><ul><li><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE1lRmZvWENZMHhSS0YzaHprbTVOOElGQVlxckNRWXRNc3FEeW9uZU1ib0QzNFZRUUs5Q1pyWElleHo1WTQ5RHFUc1JPQWhoQ0duNXNrTU1YWU90dER1S2x2b181a0hlUlZhZHNQMU1lc3RsOEx6X2J6ZNIBeEFVX3lxTE1lRmZvWENZMHhSS0YzaHprbTVOOElGQVlxckNRWXRNc3FEeW9uZU1ib0QzNFZRUUs5Q1pyWElleHo1WTQ5RHFUc1JPQWhoQ0duNXNrTU1YWU90dER1S2x2b181a0hlUlZhZHNQMU1lc3RsOEx6X2J6ZA?oc=5" target="_blank" rel="noopener">&quot;재건축하면 돈 번다더니&quot;…분담금·재초환에 달라진 셈법[재건축의 역설③]</a> <span class="press">· 뉴시스</span></li></ul></details>
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://realty.chosun.com/site/data/html_dir/2026/12/24/2026122401975.html" target="_blank" rel="noopener">대치동 은마상가 재건축,1인당 8억 빚더미?..3천억 먹튀 &#x27;검은 머리 외국...</a>
+    
+  </div>
+  <div class="meta">realty.chosun.com · 06:02</div>
+  <p class="summary">상가 연면적을 당초 계획의 절반가량으로 줄이면 아파트 일반분양 물량을 약 200가구 늘릴 수 있다는 계산이다. 대치역 앞에 모여 있는 상가를 단지 남·서·북쪽 도로변에 나눠 짓는 방안도 검토 중이다. 점포...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/417/0001169259?sid=101" target="_blank" rel="noopener">전세 난민 시름, 1주택자 세금도 한숨…다사다난 부동산</a>
+    
+  </div>
+  <div class="meta">sidae.com · 06:00</div>
+  <p class="summary">⑥10대 건설 재건축·재개발 치열해진 수주 경쟁 10대 건설사의 올해 재건축·재개발(정비사업) 수주액이 69조원을 넘어섰다. 현대건설 15조원대, 삼성물산 12조원대다. 금리·물가 상승 리스크로 복수 입찰은...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/029/0003066302?sid=101" target="_blank" rel="noopener">재초환 피했지만… 한남 10억·북아현 3억 ‘뚝’</a>
+    
+  </div>
+  <div class="meta">dt.co.kr · 05:59</div>
+  <p class="summary">서울 주요 재개발 사업장의 웃돈(프리미엄)이 빠르게 떨어지고 있다. 재건축초과이익환수제(재초환) 적용을 받지 않아 재건축의 대체 투자처로 주목받아 왔지만, 최근 집값 하락 여파를 피하지 못하고 있다. 특히 보유세...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://www.theguru.co.kr/news/article.html?no=111521" target="_blank" rel="noopener">현대건설, 5.2조 송파 대어 정조준…잠실장미·마천1구역 출격</a>
+    
+  </div>
+  <div class="meta">theguru.co.kr · 00:02</div>
+  <p class="summary">마천동 일대 재개발 사업지를 잇달아 확보한 데 이어 잠실 한강변 재건축까지 보폭을 넓히며 송파권 &#x27;디에이치&#x27; 브랜드 입지 강화에 나섰다. 27일 정비업계에 따르면 잠실 장미1·2·3차아파트 재건축조합이 지난 21일...</p>
+  
+</li>
+  </ul>
+  
+</section>
+<section class="topic-section" id="topic-policy">
+  <h2>정책·제도 (4건)</h2>
+  <ul class="list">
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/421/0009365875?sid=101" target="_blank" rel="noopener">대출 규제에 서울 아파트 &#x27;15억 이하&#x27; 쏠림…거래 비중 80% 육박</a>
+    <span class="badge">2개 언론사 보도</span>
+  </div>
+  <div class="meta">news1.kr · 06:05</div>
+  <p class="summary">정부가 지난해 10·15 대책으로 수도권·규제지역 내 주택 구입 목적의 주택담보대출 한도를 시가 15억 원 이하는 6억 원, 15억 원 초과~25억 원 이하는 4억 원, 25억 원 초과는 2억 원으로 차등 적용했기 때문이다. 예를...</p>
+  <details class="related"><summary>관련 기사 더보기</summary><ul><li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yUkZZYk5oaWZzeXltbGZOZ0p1X1hKNmMyOEttZHpiS2ZudmVhb1FKQjhIazRPbHROYmdLd2NwMGZ2ekJ0TmJfaHRoYU1GMi11RDdBUFJMMlN4d3M?oc=5" target="_blank" rel="noopener">대출 규제에 서울 아파트 &#x27;15억 이하&#x27; 쏠림…거래 비중 80% 육박</a> <span class="press">· 뉴스1</span></li></ul></details>
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://www.newspim.com/news/view/20261224000773" target="_blank" rel="noopener">공공기관 종전 부동산 민간에 팔아 이전비용 마련…핵심 부지는 공공으...</a>
+    
+  </div>
+  <div class="meta">newspim.com · 06:00</div>
+  <p class="summary">이에 따라 종전 부동산의 공공 활용과 민간 매각 사이에서 정책적 우선순위를 어떻게 설정할지, 이전 비용은 어떤 방식으로 조달할지가 향후 주요 쟁점으로 부상할 전망이다. ◆ 정부, 공공기관 이전 비용으로 종전...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://www.g-enews.com/view.php?ud=2026122616483978690c8c1c064d_1" target="_blank" rel="noopener">‘중력’을 거스른 亞 회복력, 2027년 최대 시험대… 발목 잡을 10大 리...</a>
+    
+  </div>
+  <div class="meta">g-enews.com · 05:36</div>
+  <p class="summary">중국 가계 부(富)의 약 70%가 부동산에 묶여 있어 시장 안정과 사회안전망 확충, 지방정부 재정 보강, 청년 실업 대응이 시급하다. 지정학과 원자재… 사라지지 않는 외부 충격 지정학적 측면에서는 대만 해협의 충격이...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/006/0000139464?sid=102" target="_blank" rel="noopener">윤석열 &#x27;공짜 여론조사&#x27; 무죄 판결에 한겨레 &quot;이러니 법원 비판 나와&quot;</a>
+    
+  </div>
+  <div class="meta">mediatoday.co.kr · 01:34</div>
+  <p class="summary">쪼그라든 30대 순자산 국회예산정책처가 24일 발표한 보고서에서 30대 가구의 평균 순자산은 2016년... 경향신문은 &lt;10년 전보다 쪼그라든 30대 순자산, 이래도 구조개혁 머뭇거릴텐가&gt;에서 청년층의 부동산 보유 감소를...</p>
+  
+</li>
+  </ul>
+  
+</section>
+<section class="topic-section" id="topic-etc">
+  <h2>기타 (4건)</h2>
+  <ul class="list">
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zY3FOVFNTbkxtWEdXWUtNZWNsRm5XUElDVm5aZWtSNjRRVEVhYTBPSzNRd000VXF1WkY5MnhtSmJkX0NDU1NiOWlaRQ?oc=5" target="_blank" rel="noopener">부동산 상위 1% 기준선 34억원…중위값과 20배 격차</a>
+    
+  </div>
+  <div class="meta">재경일보 · 06:10</div>
+  
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://www.mk.co.kr/news/realestate/12242943" target="_blank" rel="noopener">파나마서 45년 산 79세가 고국에서 노후를 택한 곳 … 온천·숲길 갖춘 고창타워</a>
+    
+  </div>
+  <div class="meta">매일경제 · 05:30</div>
+  <p class="summary">45년 만에 고국으로 돌아온 어르신이 고른 집, 서울시니어스 고창타워얼마 전 고창타워에서 79세 어르신 한 분을 만났다. 파나마에서 45년을 살다가 노후를 보내기 위해 고국으로 돌..</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://www.koreadaily.com/article/20261226080022417" target="_blank" rel="noopener">이민 단속에 세입자 떠난다…아파트 건물주도 압류 위기</a>
+    
+  </div>
+  <div class="meta">koreadaily.com · 01:02</div>
+  <p class="summary">월스트리트저널(WSJ)은 23일 이민 단속의 여파가 세입자뿐 아니라 임대주택 소유주와 부동산 금융시장으로 확산되고 있다고 보도했다. 대표적인 사례는 텍사스주 샌안토니오의 300가구 규모 아파트다. 건물주 애덤...</p>
+  
+</li>
+    <li class="item">
+  <div class="item-head">
+    <a class="item-title" href="https://n.news.naver.com/mnews/article/088/0001047934?sid=162" target="_blank" rel="noopener">李 인사 긍정평가 46→21%, 재점검 약속 뒤 한준호 임명…지지율 짓누를...</a>
+    
+  </div>
+  <div class="meta">imaeil.com · 01:01</div>
+  <p class="summary">인사 문제는 부동산이나 경제 정책과 달리 정책 효과를 체감하기까지 오랜 시간이 필요한 사안만은 아니다. 후보자의 이력, 검증 과정, 임명 여부와 관련한 판단이 짧은 기간에 공개되고 정치적 논쟁으로 이어질 수...</p>
+  
+</li>
+  </ul>
+  
+</section>
+
+  <footer>
+    <div class="sources"><span class="src fail">네이버부동산: 수집 실패</span> · <span class="src ok">매일경제 (50건)</span> · <span class="src ok">이데일리 (50건)</span> · <span class="src ok">서울경제 (50건)</span> · <span class="src ok">구글뉴스 키워드 (174건)</span> · <span class="src ok">네이버뉴스검색 (1200건)</span></div>
+    <div class="copyright">각 기사의 저작권은 해당 언론사에 있습니다. 이 페이지는 제목·요약 발췌와 원문 링크만 제공합니다.</div>
+    <div><a href="index.html">지난 브리핑 보기</a></div>
+  </footer>
+</div>
+</body>
+</html>
